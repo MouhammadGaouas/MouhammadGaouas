@@ -2,11 +2,11 @@
   <img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/profile-header.svg" width="100%" />
 </div>
 
-<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/sections/section-about.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/section-about.svg" width="100%" />
 
-<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/sections/section-stack.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/section-stack.svg" width="100%" />
 
-<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/sections/section-stats.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/section-stats.svg" width="100%" />
 
 <div align="center">
 
@@ -17,9 +17,9 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/sections/section-currently.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/section-currently.svg" width="100%" />
 
-<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/sections/section-connect.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/section-connect.svg" width="100%" />
 
 <div align="center">
 
@@ -27,4 +27,4 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/sections/section-footer.svg" width="100%" />
+<img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/section-footer.svg" width="100%" />
