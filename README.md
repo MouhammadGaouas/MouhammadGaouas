@@ -1,13 +1,5 @@
 <div align="center">
-
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24&height=220&section=header&text=Mouhammad%20Gaouas&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Software%20Engineering%20Student&descAlignY=60&descAlign=50)
-
-![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6DA55F&center=true&vCenter=true&width=700&lines=Building+web+applications+%F0%9F%9A%80;Learning+Python+%26+Machine+Learning+%F0%9F%A4%96;Always+shipping+something+new+%E2%9A%A1)
-
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/@MouhXDev)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@UCNFpIZjigpjzyM9Ef69qfrg)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaouasmouhammad@gmail.com)
-
+  <img src="https://raw.githubusercontent.com/MouhammadGaouas/MouhammadGaouas/main/profile-header.svg" width="100%" />
 </div>
 
 ---
